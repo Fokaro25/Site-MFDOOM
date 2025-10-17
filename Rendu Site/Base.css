@@ -1,0 +1,178 @@
+
+p{
+    font-family: Type; /* */
+}
+h1{
+    font-family: Type;
+}
+.Logo{
+    margin-left: 100px;
+}
+
+.Menu{
+    margin-left: 500px;
+    }
+.Cartopedia{
+    margin-left: 500px;
+}
+.Boutique{
+    margin-left:  75px; ;
+}
+.Suggestion{
+    margin-left: 75px;
+}
+.Contact{
+    margin-left: 75px;
+}
+.Compte{
+    margin-left: 75px;
+
+}
+
+@font-face {
+    font-family: Type;
+    src: url(BBHSansHegarty-Regular.ttf);
+}
+.Bandeau{
+    display: flex;
+    background-color: darksalmon;
+    width: 1500px;
+    border: black;
+    
+}
+.Titreaccroche{
+    background-color: crimson; width: 400px;
+    margin-left: 370px ;
+    text-align: center;
+}
+
+.debut{
+    background-image: url(imagebon.png);
+    height: 650px;
+    background-repeat: no-repeat;
+    margin-left: 210px;
+   position: sticky;
+   width: 1100px;
+}
+
+
+
+.image{
+    display: flex;
+    margin-top: 20px;
+}
+
+.Statabonne{
+    margin-left: 150px;
+}
+.stream{
+    margin-left: 20px;
+}
+
+.ligne1{
+    background-color: black;
+    height: 10px;
+    width: 1120px;
+    border-radius: 100px;
+    margin-left:200px ;
+    margin-top: 10px;
+}
+.ligne2{
+    background-color: black;
+    height: 10px;
+    width: 1120px;
+    border-radius: 100px;
+    margin-left:200px ;
+    margin-top: 10px;
+}
+.streammfdoom{
+    height: 1000px;
+}
+
+.Artistes{
+    margin-left: 210px;
+    margin-top: 10px;
+}
+.madlib{
+    height: 150px;
+    width: 200px;
+}
+.gorillaz{
+    height: 150px;
+    margin-left: 50px;
+}
+.collaboration{
+     display: flex;
+}
+.textecollab{
+    margin-left: 100px;
+}
+.separation{
+    width: 20px;
+     background-color: black;
+     margin-left: 140px;
+     border-radius: 10px;
+}
+.alchemist{
+    height: 150px;
+    margin-left: 50px;
+}
+.tribe{
+    height: 150px;
+    margin-left: 10px;
+}
+.textartistes{
+    display: flex;
+    
+}
+.textesimillaire{
+    margin-left: 470px;
+}
+.mfdoomcarte{
+    height: 400px;
+}
+.doomcarte{
+    display: flex;
+    margin-left: 200px;
+    margin-top: 20px;
+    
+}
+.textemfdoom{
+    margin-left:50px ;
+}
+.imageviktor{
+    height: 400px;
+}
+.viktorcarte{
+    display: flex;
+    margin-left: 200px;
+    margin-top: 20px;
+    
+}
+.texteviktor{
+    margin-left:50px ;
+}
+.imagemad{
+    height: 400px;
+}
+.Madvilainy{
+    display: flex;
+    margin-left: 200px;
+    margin-top: 20px;
+    
+}
+.textemad{
+    margin-left:50px ;
+}
+.imageking{
+    height: 400px;
+}
+.king{
+    display: flex;
+    margin-left: 200px;
+    margin-top: 20px;
+    
+}
+.texteking{
+    margin-left:50px ;
+}
